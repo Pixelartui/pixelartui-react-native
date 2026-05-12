@@ -1,9 +1,9 @@
-import type { GestureResponderEvent } from 'react-native';
+import type { GestureResponderEvent, StyleProp, ViewStyle } from 'react-native';
 
 export interface StyledContainerProps {
   children: React.ReactNode;
-  testId: string;
-  className?: string;
+  testID?: string;
   fullwidth?: boolean;
+  style?: StyleProp<ViewStyle>;
   onPress?: (event: GestureResponderEvent) => void;
 }
