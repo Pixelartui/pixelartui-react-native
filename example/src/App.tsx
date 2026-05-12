@@ -5,8 +5,8 @@ import { StyledContainer } from 'pixelartui-react-native';
 
 export default function App() {
   return (
-    <StyledContainer testId="test-id">
-      <Text>Testting</Text>
+    <StyledContainer testID="test-id">
+      <Text>Testing</Text>
     </StyledContainer>
   );
 }
